@@ -1,1 +1,0 @@
-# practice-creating-arrays-2-kirthi-c
